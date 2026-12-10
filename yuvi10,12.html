@@ -1,0 +1,72 @@
+import "./App.css";
+
+function App() {
+  return (
+    <div className="app-shell">
+      <header className="site-header">
+        <a className="brand" href="#home">
+          <span className="brand-mark">S</span>
+          <span>Student Desk</span>
+        </a>
+        <nav className="main-nav" aria-label="Main navigation">
+          <a href="#home">Home</a>
+          <a className="active" href="#students">Students</a>
+          <a href="#about">About</a>
+        </nav>
+      </header>
+
+      <main className="main-content" id="home">
+        <section className="page-heading" id="students">
+          <div>
+            <p className="eyebrow">STUDENT DIRECTORY</p>
+            <h1>Student Management</h1>
+            <p className="subtitle">View student information at a glance.</p>
+          </div>
+          <span className="student-count">1 student</span>
+        </section>
+
+        <section className="student-card" aria-labelledby="student-name">
+          <div className="avatar" aria-hidden="true">YS</div>
+          <div className="student-details">
+            <div className="student-title">
+              <div>
+                <h2 id="student-name">Yuvadeep S</h2>
+                <p className="student-id">Student ID: STU-2025-001</p>
+              </div>
+              <span className="status">Active</span>
+            </div>
+            <div className="detail-grid">
+              <div>
+                <span className="detail-label">Course</span>
+                <span className="detail-value">MCA</span>
+              </div>
+              <div>
+                <span className="detail-label">Year</span>
+                <span className="detail-value">1st Year</span>
+              </div>
+              <div>
+                <span className="detail-label">College</span>
+                <span className="detail-value">Sree Saraswathi Thyagaraja College</span>
+              </div>
+              <div>
+                <span className="detail-label">Email</span>
+                <span className="detail-value">yuvadeep.r@example.com</span>
+              </div>
+              <div>
+                <span className="detail-label">Phone</span>
+                <span className="detail-value">9488259724</span>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer className="site-footer" id="about">
+        <span>Student Desk</span>
+        <span>Simple student information management</span>
+      </footer>
+    </div>
+  );
+}
+
+export default App;
